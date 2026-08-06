@@ -1,3 +1,5 @@
-#Place holder for product List --product-detail version
+#Place holder for product List
+
+Updated with both main and product-detail changes.
 
 this branch contains product-list data
